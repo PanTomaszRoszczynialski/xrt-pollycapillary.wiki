@@ -15,7 +15,7 @@ Output should be:
 
 [[png/default-lens-structure.png]]
 
-To extract a list of all the capillaries do:
+To extract a list of all capillaries do:
 
     In [22]: capillaries = lens.get_capillaries()
     # And to show first capillary in that list:
