@@ -1,6 +1,6 @@
 # PolyCurveLens
 [[png/polycurve-bend-params.png]]
-In this class path of every capillary is described by sixth degree polynomial derived from ray tangentiality conditions at **y1**, **ym**, and **y2** positions. There are two predefined versions _'A'_ and _'B'_ (see below).
+In this class path of every capillary is described by sixth degree polynomial derived from ray tangentiality conditions at **y1**, **ym**, and **y2** positions. There are two predefined versions: _'A'_ and _'B'_ (see below).
 
 ## Example usage:
     In [16]: from lenses import polycapillary as lp
