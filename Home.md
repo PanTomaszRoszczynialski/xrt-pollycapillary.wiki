@@ -1,3 +1,5 @@
 Welcome to the xrt-pollycapillary wiki!
 
-[[png/lens_a.png]]
+This is a work-in-progress, currently available pages:
+
+* **[[Lens containers | Lens]]**
