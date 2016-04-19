@@ -15,6 +15,12 @@ Output should be:
 
 [[png/default-lens-structure.png]]
 
+To extract a list of all the capillaries do:
+
+    In [22]: capillaries = lens.get_capillaries()
+    # And to show first capillary in that list:
+    In [23]: capillaries[0].plot()
+
 ## Version _'A'_ (15mm focus):
 [[png/lens_a.png]]
 
