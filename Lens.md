@@ -11,6 +11,9 @@ In this class path of every capillary is described by sixth degree polynomial de
     In [18]: lens.structure.plot()
     Number of entrance channels: 133
 
+Output should be:
+
+[[png/default-lens-structure.png]]
 
 ## Version _'A'_ (15mm focus):
 [[png/lens_a.png]]
