@@ -21,6 +21,10 @@ To extract a list of all the capillaries do:
     # And to show first capillary in that list:
     In [23]: capillaries[0].plot()
 
+Which should yield another picture (aspect ratio is not realistic):
+
+[[png/lens_b-curvature.png]]
+
 ## Version _'A'_ (15mm focus):
 [[png/lens_a.png]]
 
