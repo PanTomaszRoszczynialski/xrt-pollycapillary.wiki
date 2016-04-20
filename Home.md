@@ -25,6 +25,7 @@ Throughout this wiki it is assumed that You are in the project directory, where 
 
 Currently available pages:
 
+* **[[Lens simulations | Simulations]]**
 * **[[Lens containers | Lens]]**
 * **[[Distribution of capillaries in the XZ plane at the lens entrance| Entrance-Structure]]**
 
