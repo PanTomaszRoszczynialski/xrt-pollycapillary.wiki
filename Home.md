@@ -4,7 +4,7 @@ Wiki contents:
 * **[[Lens simulations | Simulations]]**
 * **[[Distribution of capillaries in the XZ plane at the lens entrance| Entrance-Structure]]**
 * **[[Lens containers | Lens]]**
-* **[[Display results | View-Beam]]**
+* **[[Displaying results | View-Beam]]**
 
 
 ***
