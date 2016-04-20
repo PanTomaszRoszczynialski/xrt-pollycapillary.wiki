@@ -1,7 +1,7 @@
 _elementr/structures.py
 
 # LensStructure
-* [Hexagonal Structure](#HexStructure)
+* [Hexagonal](#HexStructure)
 
 Abstract class for objects defining XZ distribution of capillaries at the lens entrance.
 **Capillary radius** for the whole simulation is defined within this class.
