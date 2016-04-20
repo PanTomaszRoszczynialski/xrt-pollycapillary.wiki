@@ -61,6 +61,6 @@ After that You can start the simulation:
 
 If no errors occur, in Your selected directory files should start to appear with names formated like **processXX.csv** where XX corresponds to the internal number of python process from which the file was created - this contraption guaranties no conflicts between processes trying to write into the same file.
 
-
+Complete realization of this concept can be seen in the create_beam() function [here](https://github.com/PanTomaszRoszczynialski/xrt-pollycapillary/blob/ef970dd3ade13b237c4a274157f4390f4a71848b/main.py#L21).
 
 
