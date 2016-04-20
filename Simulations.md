@@ -55,7 +55,7 @@ After that You can start the simulation:
 
     setup.run_it()
 
-If no errors occur, in Your selected directory files should start to appear with names formated like `processXX.csv` where XX corresponds to the internal number of python process from which the file was created - this contraption guaranties no conflicts between processes trying to write into the same file.
+If no errors occur, in Your selected directory files should start to appear with names formated like **processXX.csv** where XX corresponds to the internal number of python process from which the file was created - this contraption guaranties no conflicts between processes trying to write into the same file.
 
 
 
