@@ -1,0 +1,37 @@
+# Setting up simulations
+
+Due to XRT limitations, multi-processing simulations must be run as python scripts. This wiki page shows how to prepare them. Simple example is present in the defaul version of _main.py_ file.
+
+The whole process can be broken up into three steps:
+
+### Prepare lens and capillaries
+
+    from lenses import pollycapillary as lp
+
+    lens = lp.PolyCurveLens('A')
+    caps = lens.get_capillaries()
+
+For possible manipulations please see the [Lens](Lens) and [Capillaries](Capillaries) pages.
+
+### Prepare xrt-ray traycing setup
+
+Controlling xrt backend requires defining a special class that will take capillaries generated in the previous step and run the xrt based ray-traycing simulation. For a model in which source of light shines directly into each of the capillaries **MultipleCapillariesFittedSource** class was created.
+
+    setup = fl.MultipleCapillariesFittedSource()
+    setup.set_capillaries(caps)
+
+Number of generated photons can be controlled with the use of two parameters:
+
+    setup.set_nrays(800)
+    setup.set_repeats(6)
+
+Where _nrays_ is (for this *setup*) a number of photons per repeat per capillary. So for 100 capillaries that would give 100*800*6 = 480000 photons total.
+
+Number of processes used for simulation can be set simply by:
+
+    setup.set_processes(8)
+
+
+
+
+
