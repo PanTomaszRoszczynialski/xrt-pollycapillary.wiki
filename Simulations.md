@@ -63,4 +63,4 @@ If no errors occur, in Your selected directory files should start to appear with
 
 Complete realization of this concept can be seen in the create_beam() function [here](https://github.com/PanTomaszRoszczynialski/xrt-pollycapillary/blob/ef970dd3ade13b237c4a274157f4390f4a71848b/main.py#L21).
 
-
+While those files are filled with data, You can [view them](View-Beam).
