@@ -31,7 +31,14 @@ Number of processes used for simulation can be set simply by:
 
     setup.set_processes(8)
 
+Finally xrt requires You to override a _run_process_ method which is internally responsible for performing the simulation. Your version of this method can be defined inside the *setup* class, but if so, it must be a static method. Than in Your file:
 
+    import xrt.backends.raycing.run as rr
+    rr.run_process = fl.MultipleCapillariesFittedSource.local_process
+
+### Run simulation and save data
+
+Because photon data is stored as a collection of *.csv files, special directory must be created where program will be able to write.
 
 
 
