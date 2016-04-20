@@ -1,6 +1,6 @@
 # Setting up simulations
 
-Due to XRT limitations, multi-processing simulations must be run as python scripts. This wiki page shows how to prepare them. Simple example is present in the defaul version of _main.py_ file.
+Due to XRT design, multi-processing simulations must be run as python scripts. This wiki page shows how to prepare them. Simple example is present in the defaul version of _main.py_ file.
 
 The whole process can be broken up into three steps:
 
@@ -25,7 +25,7 @@ Number of generated photons can be controlled with the use of two parameters:
     setup.set_nrays(800)
     setup.set_repeats(6)
 
-Where _nrays_ is (for this *setup*) a number of photons per repeat per capillary. So for 100 capillaries that would give 100*800*6 = 480000 photons total.
+Where _nrays_ is (for this *setup*) a number of photons per repeat per capillary. So for 100 capillaries that would give 100\*800\*6 = 480000 photons total.
 
 Number of processes used for simulation can be set simply by:
 
@@ -38,7 +38,25 @@ Finally xrt requires You to override a _run_process_ method which is internally 
 
 ### Run simulation and save data
 
-Because photon data is stored as a collection of *.csv files, special directory must be created where program will be able to write.
+Because photon data is stored as a collection of *.csv files, special directory must be created where program will be able to write:
+
+    import os
+
+    dirname = 'example_lens'
+
+    # Check if directory exists and create one if not
+    if not os.path.exists(dirname):
+        os.makedirs(dirname)
+   
+    # Set the setup to write in this directory
+    setup.set_folder(dirname)
+
+After that You can start the simulation:
+
+    setup.run_it()
+
+If no errors occur, in Your selected directory files should start to appear with names formated like `processXX.csv` where XX corresponds to the internal number of python process from which the file was created - this contraption guaranties no conflicts between processes trying to write into the same file.
+
 
 
 
