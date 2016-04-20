@@ -1,5 +1,6 @@
 Welcome to the xrt-pollycapillary wiki!
-
+* [Installation](#installation)
+* [Usage](#user-guidance)
 
 ### Installation
 
