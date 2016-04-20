@@ -1,4 +1,4 @@
-_elementr/structures.py
+/elements/structures.py
 
 # LensStructure
 * [Hexagonal](#hexstructure)
