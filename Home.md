@@ -11,7 +11,7 @@ If You get a SSL authentication error (which is probable), easiest way around it
 
     git config --global http.sslVerify false
 
-If You have SSH authentication configured with git, this should work straight away:
+If You have SSH authentication configured with github, this should work straight away:
 
     git clone --recursive --depth=1 git@github.com:PanTomaszRoszczynialski/xrt-pollycapillary.git
 
