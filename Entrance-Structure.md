@@ -4,7 +4,7 @@
 
 # LensStructure
 
-Abstract class for objects defining XZ distribution of capillaries at the lens entrance.
+Abstract class for objects (python sense) defining XZ distribution of capillaries at the lens entrance.
 **Capillary radius** for the whole simulation is defined within this class.
 
 Predefined structures are avaiable:
