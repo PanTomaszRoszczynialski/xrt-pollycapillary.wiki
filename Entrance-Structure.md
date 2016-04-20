@@ -8,6 +8,15 @@ Abstract class for objects defining XZ distribution of capillaries at the lens e
 
 Predefined structures are avaiable:
 
+## Singular
+#### Keyword arguments
+* **rIn** - capillary radius
+* **xin** - capillary entrance x-position
+* **zin** - capillary entrance z-position
+* default constructor **Singular**(_self_, xin=0, zin=0, rIn=0.05)
+
+This class is usefull for [single capillary tryouts](#TODO)
+
 ## HexStructure
 #### Keyword arguments:
 * **rIn**  - capillary radius
