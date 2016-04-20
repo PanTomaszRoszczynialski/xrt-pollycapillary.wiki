@@ -15,7 +15,7 @@ If You have SSH authentication configured with git, this should work straight aw
 
     git clone --recursive --depth=1 git@github.com:PanTomaszRoszczynialski/xrt-pollycapillary.git
 
-After that, `cd xrt-pollycapillary` should take You into the working directory, where `python main.py` will run currently ray-traycing for currently prepared configuration.
+After that, `cd xrt-pollycapillary` should take You into the working directory, where `python main.py` will run ray-traycing for currently prepared configuration.
 
 ***
 ### User guidance
