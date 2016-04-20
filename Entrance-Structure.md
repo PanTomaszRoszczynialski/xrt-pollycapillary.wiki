@@ -30,3 +30,5 @@ To change structure parameters use _keyword arguments_:
 
     In [14]: hxs.plot()
     Number of entrance channels: 703
+
+[[png/hex-structure-ny-7.png]]
