@@ -1,6 +1,7 @@
 /elements/structures.py
 * [Single capillary](#singular)
 * [Hexagonal structure](#hexstructure) (realistic)
+* [Load from file](#fromfile)
 
 # LensStructure
 
@@ -49,9 +50,9 @@ To change structure parameters use any of the constructor's _keyword arguments_:
 #### Keyword arguments:
 * **filepath** - file with rows of _float_ coordinates separated by a comma
 * **rIn** - capillary radius, used later for simulations
-* default constructor: **FromFile**(self, filepath, rIn=0.05)
+* default constructor: **FromFile**(_self_, filepath, rIn=0.05)
 
-If You place a file named **example.csv** in project directory, containing for example four lines:
+If You place a file named **example.csv** in project directory, containing for example four lines like so:
 
     0,0
     0.1,0.1
@@ -65,3 +66,7 @@ Then:
     In [3]: file_structure.plot()
 
 [[png/file-structure.png]]
+
+**Caution:**
+
+Please, be ware that You have to control if capillary radius value is reasonable, in the example above radius is equal to 0.3 mm wich is more than distance between capillaries and makes the setup non-realistic.
