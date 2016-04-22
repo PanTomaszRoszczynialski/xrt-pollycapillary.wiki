@@ -62,7 +62,7 @@ If You place a file named **example.csv** in project directory, containing for e
 Then:
 
     In [1]: from elements import structures as es
-    file_structure = es.FromFile('example.csv', 0.3)
+    In [2]: file_structure = es.FromFile('example.csv', 0.3)
     In [3]: file_structure.plot()
 
 [[png/file-structure.png]]
