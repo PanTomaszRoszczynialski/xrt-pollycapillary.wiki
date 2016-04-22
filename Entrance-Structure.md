@@ -22,7 +22,7 @@ This class is usefull for [single capillary tryouts](#TODO)
 ## HexStructure
 #### Keyword arguments:
 * **rIn**  - capillary radius
-* **wall** - distance between neighboring capillaries is equal to rIn + wall
+* **wall** - distance between centers of neighboring capillaries is equal to rIn + 2\*wall
 * **ny_bundle** - number of bundles in the structure's diagonal
 * **nx_capillary** - number of capillaries in one bundle's diagonal
 * default constructor: **HexStructure**(_self_, rIn=0.005, wall=0.005, nx_capillary=5, ny_bundle=3)
