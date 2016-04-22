@@ -44,3 +44,24 @@ To change structure parameters use any of the constructor's _keyword arguments_:
     Number of entrance channels: 703
 
 [[png/hex-structure-ny-7.png]]
+
+## FromFile
+#### Keyword arguments:
+* **filepath** - file with rows of _float_ coordinates separated by a comma
+* **rIn** - capillary radius, used later for simulations
+* default constructor: **FromFile**(self, filepath, rIn=0.05)
+
+If You place a file named **example.csv** in project directory, containing for example four lines:
+
+    0,0
+    0.1,0.1
+    -0.2,0.01
+    -1,0.2
+
+Then:
+
+    In [1]: from elements import structures as es
+    file_structure = es.FromFile('example.csv', 0.3)
+    In [3]: file_structure.plot()
+
+[[png/file-structure.png]]
