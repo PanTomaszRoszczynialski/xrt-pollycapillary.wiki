@@ -69,4 +69,4 @@ Then:
 
 **Caution:**
 
-Please, be ware that You have to control if capillary radius value is reasonable, in the example above radius is equal to 0.3 mm wich is more than distance between capillaries and makes the setup non-realistic.
+Please, be ware that You have to control if capillary radius value is reasonable, in the example above radius is equal to 0.3 mm wich is more than the distance between capillaries and makes the setup not realistic.
