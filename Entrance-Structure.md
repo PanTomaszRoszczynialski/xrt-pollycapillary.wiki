@@ -17,7 +17,7 @@ Predefined structures are avaiable:
 * **zin** - capillary entrance z-position
 * default constructor **Singular**(_self_, xin=0, zin=0, rIn=0.05)
 
-This class is usefull for [single capillary tryouts](#TODO)
+This class is usefull for [single capillary tryouts](./Examples#single-capillary)
 
 ## HexStructure
 #### Keyword arguments:
