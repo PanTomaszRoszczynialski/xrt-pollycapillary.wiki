@@ -14,7 +14,7 @@ After that You can simpy view the results as described in [this](view-beam) part
     In [4]: bp = up.BeamPlotter(beam)
     In [5]: bp.show(140)
 
-[[png/singular_at_140.png]] (currently generating)
+[[png/singular_at_140.png]]
 
 Clearly in the above image not enough photons were send through the capillary to get a clear and well avaraged picture. It is highly recommended to experiment with the **set_nrays** and **set_repeats** methods to get a properly tuned number of photons.
 
@@ -26,6 +26,6 @@ By changing couple of lines in the previous code, You can easli prepare a simula
 
 [[png/example_102_part.png]]
 
-After the full simulation is over You shall see:
+After the full simulation is over You shall see  (currently generating):
 
 [[png/example_102_full.png]]
