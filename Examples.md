@@ -2,7 +2,7 @@
 
 To define a complex capillary shape, You need to create a [Lens](Lens) object, in which relation between capillary position and its curvature is situated. 
 
-So if You want to create a capillary with starting position in XZ plane at (1mm, 1mm) with 0.3mm entrance radius, You should prepare Your **main.py** like in [here](https://github.com/PanTomaszRoszczynialski/xrt-pollycapillary/blob/bd170adb3b6496807aa193683d2c2c62a5f7c8fe/main.py#L21). 
+So if You want to create a capillary with starting position in XZ plane at (1mm, 1mm) with 0.1mm entrance radius, You should prepare Your **main.py** like in [here](https://github.com/PanTomaszRoszczynialski/xrt-pollycapillary/blob/cf42f79317be47f8ebee8d6557eb0d9c00b084c7/main.py#L21). 
 
 After that You can simpy view the results as described in [this](view-beam) part of the wiki. 
 
