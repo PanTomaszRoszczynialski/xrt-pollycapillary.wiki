@@ -26,6 +26,6 @@ By changing couple of lines in the previous code, You can easli prepare a simula
 
 [[png/example_102_part.png]]
 
-After the full simulation is over You shall see:
+And after the simulation is over:
 
 [[png/example_102_full.png]]
