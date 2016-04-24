@@ -1,5 +1,5 @@
-* [Single Capillary](single-capillary)
-* [Mutliple Capillaries](multiple-capillaries)
+* [Single Capillary](#single-capillary)
+* [Mutliple Capillaries](#multiple-capillaries)
 
 ## Single capillary
 
