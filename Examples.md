@@ -72,3 +72,6 @@ Now all of the photons' y-position is equal to 155 which is the focal spot for t
     In [11]: cp.show(170)
 
 [[png/example_103_fs_cut_end.png]]
+
+Image sharpening in the z-direction begin to apear. For hints on how to create more complex configurations see this **[main.py](https://github.com/PanTomaszRoszczynialski/xrt-pollycapillary/blob/923e07f64f8d7db983a33ee3d8a2d586ebcb5df3/main.py)** file, which was used to produce this animation:
+
