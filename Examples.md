@@ -71,4 +71,4 @@ Now all of the photons' y-position is equal to 155 which is the focal spot for t
     # And at the default detector position (170mm)
     In [11]: cp.show(170)
 
-[[png/examle_103_fs_cut_end.png]]
+[[png/example_103_fs_cut_end.png]]
