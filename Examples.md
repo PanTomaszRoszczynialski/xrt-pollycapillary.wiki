@@ -1,5 +1,6 @@
 * [Single Capillary](#single-capillary)
 * [Mutliple Capillaries](#multiple-capillaries)
+* [Focal Spot Beam Manipulations](#focal-spot-manipulations)
 
 ## Single capillary
 
@@ -32,3 +33,42 @@ By changing couple of lines in the previous code, You can easli prepare a simula
 And after the simulation is over:
 
 [[png/example_102_full.png]]
+
+### Focal Spot Manipulations
+## Single slit simulation
+
+Assuming Your `/example_lens` folder contains files generated in the [previous example](#hexagonal-structure) You can now perform beam operations related to object interactions, here we will show how to imitade single slit experiment (in the XCAMPO terms, not the particle-wave duality experiment).
+
+We begin by loading the beam and displaying at the focal spot:
+
+
+    In [1]: from utils import beam as ub
+    In [2]: from utils import plotter as up
+    In [3]: beam = ub.load_beam('example_lens')
+    In [4]: bp = up.BeamPlotter(beam)
+    In [5]: bp.show(155)
+
+[[png/example_103_fs_full.png]]
+
+**BeamPlotter** can show photons at any position, but inside the **beam** container they are still at the lens exit. We need to propagate them to the focal spot:
+
+    # Takes beam 'by reference' and doesn't return anything
+    In [6]: ub.move_beam_to(beam, 155)
+
+Now all of the photons' y-position is equal to 155 which is the focal spot for the lens used here. Now using numpy array manipulations it is possible to to remove photons with conditions regarding their XZ positions:
+
+    # Get indices of photons between -0.06 and 0.06 mm in the x-direction
+    In [7]: ids = (beam.x > -0.06) & (beam.x < 0.06)
+    # Copy related photons to a separate Beam container
+    In [8]: ceam = ub.copy_by_index(beam, ids)
+    # Create another BeamPlotter instance with the new Beam (named ceam)
+    In [9]: cp = up.BeamPlotter(ceam)
+    # Display at the focal spot
+    In [10]: cp.show(155)
+
+[[png/example_103_fs_cut.png]]
+
+    # And at the default detector position (170mm)
+    In [11]: cp.show(170)
+
+[[png/examle_103_fs_cut_end.png]]
