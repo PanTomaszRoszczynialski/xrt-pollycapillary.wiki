@@ -38,7 +38,21 @@ For example let's use the source to shine in multiple directions:
 
 [[png/fit-source-102.png]]
 
+To see how direction distribution works You can use **set_dxprime** and **set_dzprime** functions for each directions (XZ), for example:
 
+    In [22]: source = so.FitGeometricTest()
+    In [23]: source.set_dx_prime(1)
+    # Shine straight into the camera
+    In [24]: beam = source.shine([0, 1, 0])
+    In [25]: bp = up.BeamPlotter(beam)
+    # Set constant limits to see beam divergence
+    In [26]: bp.set_limits([-2.5 , 2.5])
+    In [27]: bp.show(1)
 
+[[png/fit-source-104.png]]
+
+    In [28]: bp.show(10)
+
+[png/fit-source-105.png]]
 
 
