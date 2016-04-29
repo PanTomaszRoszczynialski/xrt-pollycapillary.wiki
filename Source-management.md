@@ -47,10 +47,12 @@ To see how direction distribution works You can use **set_dxprime** and **set_dz
     In [25]: bp = up.BeamPlotter(beam)
     # Set constant limits to see beam divergence
     In [26]: bp.set_limits([-2.5 , 2.5])
+    # View beam 1mm from the source
     In [27]: bp.show(1)
 
 [[png/fit-source-103.png]]
 
+    # And 10mm from the source
     In [28]: bp.show(10)
 
 [[png/fit-source-104.png]]
