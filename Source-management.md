@@ -41,7 +41,7 @@ For example let's use the source to shine in multiple directions:
 To see how direction distribution works You can use **set_dxprime** and **set_dzprime** functions for each directions (XZ), for example:
 
     In [22]: source = so.FitGeometricTest()
-    In [23]: source.set_dx_prime(1)
+    In [23]: source.set_dx_prime(0.01)
     # Shine straight into the camera
     In [24]: beam = source.shine([0, 1, 0])
     In [25]: bp = up.BeamPlotter(beam)
