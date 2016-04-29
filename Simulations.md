@@ -2,7 +2,7 @@
 
 * [Optical elements preparation](#prepare-lens-and-capillaries)
 * [XRT based ray-traycing setup](#prepare-xrt-ray-traycing-setup)
-    - [Source](#source)
+    - [Source parameters](#source)
 * [Run simulation](#run-simulation-and-save-data)
 
 Due to XRT design, multi-processing simulations must be run as python scripts. This wiki page shows how to prepare them. Simple example is present in the defaul version of _main.py_ file.
