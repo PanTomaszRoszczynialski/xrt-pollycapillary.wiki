@@ -2,6 +2,7 @@
 
 * [Optical elements preparation](#prepare-lens-and-capillaries)
 * [XRT based ray-traycing setup](#prepare-xrt-ray-traycing-setup)
+    - [Source](#source)
 * [Run simulation](#run-simulation-and-save-data)
 
 Due to XRT design, multi-processing simulations must be run as python scripts. This wiki page shows how to prepare them. Simple example is present in the defaul version of _main.py_ file.
@@ -33,7 +34,7 @@ Source size is automatically fited to cover capillary entrance -- it is a rectan
 
 Where _nrays_ is (for this *setup*) a number of photons per repeat per capillary. So for 100 capillaries that would give 100\*800\*6 = 480000 photons total.
 
-Source divergence can be set with setup.**set_dxprime**(value) and setup**set_dzprime**(value). See the [source page](source-management).
+Source divergence can be set with setup.**set_dxprime**(value) and setup.**set_dzprime**(value). See the [source page](source-management).
 
 Number of processes used for simulation can be set simply by:
 
