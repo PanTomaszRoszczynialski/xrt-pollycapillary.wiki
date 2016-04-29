@@ -25,6 +25,10 @@ For example let's use the source to shine in multiple directions:
 
 [[png/fit-source-101.png]]
 
+    In [10]: bp.show(5)
+
+[[png/fir-source-102.png]]
+
 
 
 
