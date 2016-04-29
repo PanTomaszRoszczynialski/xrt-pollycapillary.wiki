@@ -49,10 +49,10 @@ To see how direction distribution works You can use **set_dxprime** and **set_dz
     In [26]: bp.set_limits([-2.5 , 2.5])
     In [27]: bp.show(1)
 
-[[png/fit-source-104.png]]
+[[png/fit-source-103.png]]
 
     In [28]: bp.show(10)
 
-[[png/fit-source-105.png]]
+[[png/fit-source-104.png]]
 
 
