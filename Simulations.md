@@ -34,7 +34,12 @@ Source size is automatically fitted to cover capillary entrance -- it is a recta
 
 Where _nrays_ is (for this *setup*) a number of photons per repeat per capillary. So for 100 capillaries that would give 100\*800\*6 = 480000 photons total.
 
-Source divergence can be set with setup.**set_dxprime**(value) and setup.**set_dzprime**(value). See the [source page](source-management).
+Source divergence can be set with setup.**set_dxprime**(value) and setup.**set_dzprime**(value). See the [source page](source-management). Here You can simply do
+
+    setup.set_dxprime(0.00001)
+    setup.set_dzprime(0.1)
+
+to get very unreal and asymmetric source.
 
 Number of processes used for simulation can be set simply by:
 
