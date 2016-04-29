@@ -39,7 +39,7 @@ Source divergence can be set with setup.**set_dxprime**(value) and setup.**set_d
     setup.set_dxprime(0.00001)
     setup.set_dzprime(0.1)
 
-to get very unreal and asymmetric source.
+to get very unreal and asymmetric source. Default value for both **x** and **z** directions is equal to **0.01**.
 
 Number of processes used for simulation can be set simply by:
 
