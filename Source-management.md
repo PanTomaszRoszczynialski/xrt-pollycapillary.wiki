@@ -4,7 +4,7 @@ Main job of the source is the control of photons properties distributions. Avaia
 * [Direction](#xz-direction-distribution)
 * [Size](#xz-source-size)
 
-To generate examples in this article we will use **FitGeometricTest** class created as a wrapper for **FitGeometricSource** which is used to shine directly into the capillaries. Test class is a source placed at (0, 0, 0) position, capable in shining photons with _flat_ distributions in any **direction** by using **test**.shine(_direction_). See examples below.
+To generate examples in this article we will use **FitGeometricTest** class created as a wrapper for **FitGeometricSource** which is used to shine directly into the capillaries. Test class is a source placed at (0, 0, 0) position, capable in shining photons with _flat_ distributions in any **direction** by using `**test**.shine(_direction_)`. See examples below.
 
 ### XZ Position distribution
 
