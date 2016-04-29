@@ -1,6 +1,5 @@
 Main job of the source is the control of photons properties distributions. Avaiable properties are:
 
-* Energy 
 * Direction 
 * Position
 
@@ -37,6 +36,8 @@ For example let's use the source to shine in multiple directions:
     In [10]: bp.show(5)
 
 [[png/fit-source-102.png]]
+
+## XZ Direction distribution
 
 To see how direction distribution works You can use **set_dxprime** and **set_dzprime** functions for each directions (XZ), for example:
 
