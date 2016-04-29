@@ -57,4 +57,21 @@ To see how direction distribution works You can use **set_dxprime** and **set_dz
 
 [[png/fit-source-104.png]]
 
+Source size can be controlled in the same manner with **set_dx** and **set_dz** functions:
 
+    In [32]: source = so.FitGeometricTest()
+    In [33]: source.set_dz(0.5)
+    In [34]: beam = source.shine([0, 1, 0])
+    In [35]: bp = up.BeamPlotter(beam)
+    # View beam 1mm from the source
+    In [37]: bp.show(1)
+
+[[png/fit-source-105.png]]
+
+    In [43]: source.set_dz(0.1)
+    In [44]: beam = source.shine([0, 1, 0])
+    In [45]: bp = up.BeamPlotter(beam)
+    # View beam 1mm from the source
+    In [47]: bp.show(1)
+
+[[png/fit-source-106.png]]
