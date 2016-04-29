@@ -15,16 +15,25 @@ For example let's use the source to shine in multiple directions:
     In [2]: from utils import plotter as up
     In [3]: import numpy as np
     In [4]: from elements import sources as so
+    # Prepare empty beam container
     In [5]: beam = ub.empty_beam()
+
+    # Create source testing object
+    # By default source is in the position (0, 0, 0)
     In [6]: source = so.FitGeometricTest()
+
+    # Shine in 10 directions placed on half of a circle
     In [7]: for it in range(10):
        ...:     direction = [5.0 * np.sin(0.314 * it), 1.0, 5.0 * np.cos(0.314 * it)]
        ...:     beam.concatenate(source.shine(direction))
+
+    # Show photons 1.5mm from the source
     In [8]: bp = up.BeamPlotter(beam)
     In [9]: bp.show(1.5)
 
 [[png/fit-source-101.png]]
 
+    # And 5mm from the source
     In [10]: bp.show(5)
 
 [[png/fit-source-102.png]]
