@@ -24,12 +24,16 @@ Controlling xrt backend requires defining a special class that will take capilla
     setup = fl.MultipleCapillariesFittedSource()
     setup.set_capillaries(caps)
 
-Number of generated photons can be controlled with the use of two parameters:
+#### Source
+
+Source size is automatically fited to cover capillary entrance -- it is a rectangle circumscribed (opisany?) on a capillary entrance-defining circle. Number of generated photons can be controlled with the use of two parameters:
 
     setup.set_nrays(800)
     setup.set_repeats(6)
 
 Where _nrays_ is (for this *setup*) a number of photons per repeat per capillary. So for 100 capillaries that would give 100\*800\*6 = 480000 photons total.
+
+Source divergence can be set with setup.**set_dxprime**(value) and setup**set_dzprime**(value). See the [source page](source-management).
 
 Number of processes used for simulation can be set simply by:
 
