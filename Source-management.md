@@ -1,7 +1,8 @@
 Main job of the source is the control of photons properties distributions. Avaiable properties are:
 
 * [Position](#xz-position-distribution)
-* [Direction ](#xz-direction-distribution)
+* [Direction](#xz-direction-distribution)
+* [Size](#xz-source-size)
 
 To generate examples in this article we will use **FitGeometricTest** class created as a wrapper for **FitGeometricSource** which is used to shine directly into the capillaries. Test class is a source placed at (0, 0, 0) position, capable in shining photons with _flat_ distributions in any **direction** by using **test**.shine(_direction_). See examples below.
 
@@ -57,6 +58,8 @@ To see how direction distribution works You can use **set_dxprime** and **set_dz
     In [28]: bp.show(10)
 
 [[png/fit-source-104.png]]
+
+## XZ Source size
 
 Source size can be controlled in the same manner with **set_dx** and **set_dz** functions:
 
