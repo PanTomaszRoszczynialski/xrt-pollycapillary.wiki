@@ -6,6 +6,8 @@ Main job of the source is the control of photons properties distributions. Avaia
 
 To generate examples in this article we will use **FitGeometricSource** class created for shining directly into the capillaries.
 
-### Energy distribution
+### XZ Position distribution
+
+For example let's use the source to shine in multiple directions:
 
 
