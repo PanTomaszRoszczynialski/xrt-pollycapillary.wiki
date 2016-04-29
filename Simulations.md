@@ -27,7 +27,7 @@ Controlling xrt backend requires defining a special class that will take capilla
 
 #### Source
 
-Source size is automatically fited to cover capillary entrance -- it is a rectangle circumscribed (opisany?) on a capillary entrance-defining circle. Number of generated photons can be controlled with the use of two parameters:
+Source size is automatically fitted to cover capillary entrance -- it is a rectangle circumscribed (pl: opisany?) on a capillary entrance-defining circle. Source position is right at the beginning of the capillary. Number of generated photons can be controlled with the use of two parameters:
 
     setup.set_nrays(800)
     setup.set_repeats(6)
