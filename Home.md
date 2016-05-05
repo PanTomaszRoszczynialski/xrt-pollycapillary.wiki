@@ -5,7 +5,7 @@ Wiki contents:
 * **[[Distribution of capillaries in the XZ plane at the lens entrance| Entrance-Structure]]**
 * **[[Lens containers | Lens]]**
 * **[[Displaying results | View-Beam]]**
-* **[[Source | Source-Manipulations]]**
+* **[[Source | Source-Management]]**
 * **[[Examples | Examples]]**
 
 
