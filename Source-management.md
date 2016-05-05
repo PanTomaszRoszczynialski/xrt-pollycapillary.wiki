@@ -61,6 +61,8 @@ To see how direction distribution works You can use **set_dxprime** and **set_dz
 
 ## XZ Source size
 
+(For setups with multiple capillaries and fitted source those setting are automatically adjusted to fit capillaries entrance radius)
+
 Source size can be controlled in the same manner with **set_dx** and **set_dz** functions:
 
     In [32]: source = so.FitGeometricTest()
