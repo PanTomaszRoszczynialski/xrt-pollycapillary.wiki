@@ -93,7 +93,8 @@ We can set a 3 dimensional source origin point, around which photons are distrib
     In [53]: source.set_source_position([0, 0, 0])
     In [54]: beam = source.shine([5, 1, 5])
     In [55]: source.set_source_position([0, 2, 0])
-    In [56]: bp = up.BeamPlotter(beam)
-    In [57]: beam = source.shine([0, 1, -1])
+    In [56]: beam.concatenate(source.shine([0, 1, -1]))
+    In [57]: bp = up.BeamPlotter(beam)
+    In [58]: beam = source.shine([0, 1, -1])
     # View beam 1mm from the source
-    In [58]: bp.show(1)
+    In [59]: bp.show(1)
