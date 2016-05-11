@@ -95,4 +95,6 @@ For **FitGeometricSource** You only need to set the y-position. X and Z will be 
     In [56]: beam.concatenate(source.shine([1, 1, -1]))
     In [57]: bp = up.BeamPlotter(beam)
     # View beam 1mm from the source
-    In [59]: bp.show(1)
+    In [59]: bp.show(4)
+
+[[png/fit-source-107.png]]
