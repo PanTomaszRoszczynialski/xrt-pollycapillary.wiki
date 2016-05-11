@@ -86,7 +86,6 @@ Source size can be controlled in the same manner with **set_dx** and **set_dz** 
 ## XYZ Position
 
 For **FitGeometricSource** You only need to set the y-position. X and Z will be automatically calculated within the **shine()** function.
-We can set a 3 dimensional source origin point, around which photons are distributed. Let's try to use this property:
 
     In [52]: source = so.FitGeometricTest()
     # [X, Y, Z], each value is in millimeteres
@@ -95,6 +94,5 @@ We can set a 3 dimensional source origin point, around which photons are distrib
     In [55]: source.set_source_position([0, 2, 0])
     In [56]: beam.concatenate(source.shine([0, 1, -1]))
     In [57]: bp = up.BeamPlotter(beam)
-    In [58]: beam = source.shine([0, 1, -1])
     # View beam 1mm from the source
     In [59]: bp.show(1)
