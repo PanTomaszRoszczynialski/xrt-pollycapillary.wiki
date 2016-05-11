@@ -1,12 +1,13 @@
 Main job of the source is the control of photons properties distributions. Avaiable properties are:
 
-* [Position](#xz-position-distribution)
+* [Source Creation](#source-creation)
 * [Direction](#xz-direction-distribution)
 * [Size](#xz-source-size)
+* [XYZ Position](#xyz-position)
 
 To generate examples in this article we will use **FitGeometricTest** class created as a wrapper for **FitGeometricSource** which is used to shine directly into the capillaries. Test class is a source placed at (0, 0, 0) position, capable of shining photons with _flat_ distributions in any **direction** by using `test.shine(_direction_)`. See examples below.
 
-### XZ Position distribution
+### Source Creation
 
 For example let's use the source to shine in multiple directions:
 
@@ -81,3 +82,17 @@ Source size can be controlled in the same manner with **set_dx** and **set_dz** 
     In [47]: bp.show(1)
 
 [[png/fit-source-106.png]]
+
+## XYZ Position
+
+We can set a 3 dimensional source origin point, around which photons are distributed. Let's try to use this property:
+
+    In [52]: source = so.FitGeometricTest()
+    # [X, Y, Z], each value is in millimeteres
+    In [53]: source.set_source_position([5, 0, 5])
+    In [54]: beam = source.shine([0, 1, 1])
+    In [55]: source.set_source_position([-4, 0, -2])
+    In [56]: bp = up.BeamPlotter(beam)
+    In [57]: beam = source.shine([0, 1, 1])
+    # View beam 1mm from the source
+    In [58]: bp.show(1)
